@@ -1,1 +1,1 @@
-Welcome to the RT wiki!![](file:///Users/pboutin/Downloads/verrert.png)
+Welcome to the RT wiki!!![](file:///Users/pboutin/Downloads/verrert.png)
